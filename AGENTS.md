@@ -50,12 +50,12 @@ Jest (jsdom) runs behavior tests. Playwright runs visual tests against a built S
 - Baselines live under `tests/visual/stories.spec.ts-snapshots/*-chromium-linux.png` and are generated on Linux for CI parity.
 - After adding or changing a story, regenerate baselines in the Playwright Linux container from the repo root:
 
-  ```bash
-  docker run --rm --ipc=host -e CI=true -v "$(pwd)":/work -w /work \
-    mcr.microsoft.com/playwright:v1.65.0-noble bash -lc \
-    "npm i -g pnpm@12.23.0 >/dev/null && pnpm install --frozen-lockfile && \
-     pnpm run build-storybook && pnpm run test:visual:update"
-  ```
+    ```bash
+    docker run --rm --ipc=host -e CI=true -v "$(pwd)":/work -w /work \
+      mcr.microsoft.com/playwright:v1.65.0-noble bash -lc \
+      "npm i -g pnpm@12.25.1 >/dev/null && pnpm install --frozen-lockfile && \
+       pnpm run build-storybook && pnpm run test:visual:update"
+    ```
 - Review the regenerated PNGs visually before committing. Never commit `-actual.png` / `-diff.png` outputs (ignored by `.gitignore`).
 - If a story is intentionally non-deterministic (dates, randomness), stub it in the story file — do not loosen `maxDiffPixelRatio`.
 
@@ -66,16 +66,16 @@ Jest (jsdom) runs behavior tests. Playwright runs visual tests against a built S
 - Stories use CSF3: `const meta: Meta<typeof X>` + `StoryObj<typeof X>`; default export is the meta.
 - Components that call `useStyle` / `useConfig` / `useCookieState` must be wrapped in the `CookieConsentProvider`. Use `withConsentProvider` from `.storybook/decorators.tsx`; configure per-story via `parameters.consent`:
 
-  ```ts
-  parameters: {
-      consent: {
-          includeCookieBanner: false,
-          markBannerDismissed: true,
-          preSetCookies: { website_consent: 'given' },
-          config: { lang: 'enUS' }
-      }
-  }
-  ```
+    ```ts
+    parameters: {
+        consent: {
+            includeCookieBanner: false,
+            markBannerDismissed: true,
+            preSetCookies: { website_consent: 'given' },
+            config: { lang: 'enUS' }
+        }
+    }
+    ```
 - Reuse `defaultStoryConfig`, `essentialProvider`, `analyticsProvider`, etc. from `src/test-utils/fixtures.ts`. Do not inline ad-hoc providers.
 - Scope: one theme (`DefaultTheme`) and one locale (`enUS`) unless the story is specifically exercising theming or i18n.
 - Variants should cover default state plus any meaningful interactive state (expanded, gated, disabled). Drive interactive states with a `play` function when the interaction is stable.
