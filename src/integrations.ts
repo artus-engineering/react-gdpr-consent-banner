@@ -48,11 +48,7 @@ export interface CustomScriptIntegration extends IntegrationBase {
 }
 
 export type IntegrationDescriptor =
-    | GtmIntegration
-    | Ga4Integration
-    | GoogleAdsIntegration
-    | MetaPixelIntegration
-    | CustomScriptIntegration
+    GtmIntegration | Ga4Integration | GoogleAdsIntegration | MetaPixelIntegration | CustomScriptIntegration
 
 export type IntegrationType = IntegrationDescriptor['type']
 
