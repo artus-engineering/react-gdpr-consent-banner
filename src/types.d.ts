@@ -17,11 +17,7 @@ export type TranslationSections =
 export type DescriptionSubSection = 'cookieDetails' | 'reconsentNotice'
 export type CommonSubSection = 'of'
 export type ButtonSubSection =
-    | 'acceptAllCookies'
-    | 'rejectAllNonNecessaryCookies'
-    | 'acceptSelectedCookies'
-    | 'showDetails'
-    | 'back'
+    'acceptAllCookies' | 'rejectAllNonNecessaryCookies' | 'acceptSelectedCookies' | 'showDetails' | 'back'
 export type HeadingSubSection = 'details' | 'banner' | 'consentGate'
 export type DetailsSubSection =
     | 'expandCookieDetails'
