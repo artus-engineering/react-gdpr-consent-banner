@@ -3,37 +3,37 @@ holds:
       root: /
       current: 7.29.x
       blocked: ">=8.0.0"
-      reason: "Babel 8 re-check (2026-12-15): same failure — 14/16 suites failed, coverage 2.2% with @babel/preset-*@8.1.5; babel-jest transform not applied."
+      reason: "Babel 8 re-check (2026-12-22): 14/16 suites failed, coverage 2.2% with @babel/preset-*@8.1.5/@babel/preset-typescript@8.1.8; babel-jest transform not applied."
       source: automation
       since: 2026-11-14
-      last_checked: 2026-12-15
+      last_checked: 2026-12-22
       migration_pr: null
     - package: "@babel/preset-react"
       root: /
       current: 7.29.x
       blocked: ">=8.0.0"
-      reason: "Babel 8 re-check (2026-12-15): same failure — 14/16 suites failed, coverage 2.2% with @babel/preset-*@8.1.5; babel-jest transform not applied."
+      reason: "Babel 8 re-check (2026-12-22): 14/16 suites failed, coverage 2.2% with @babel/preset-*@8.1.5/@babel/preset-typescript@8.1.8; babel-jest transform not applied."
       source: automation
       since: 2026-11-14
-      last_checked: 2026-12-15
+      last_checked: 2026-12-22
       migration_pr: null
     - package: "@babel/preset-typescript"
       root: /
       current: 7.29.x
       blocked: ">=8.0.0"
-      reason: "Babel 8 re-check (2026-12-15): same failure — 14/16 suites failed, coverage 2.2% with @babel/preset-*@8.1.5; babel-jest transform not applied."
+      reason: "Babel 8 re-check (2026-12-22): 14/16 suites failed, coverage 2.2% with @babel/preset-*@8.1.5/@babel/preset-typescript@8.1.8; babel-jest transform not applied."
       source: automation
       since: 2026-11-14
-      last_checked: 2026-12-15
+      last_checked: 2026-12-22
       migration_pr: null
     - package: typescript
       root: /
       current: 6.0.x
       blocked: ">=7.0.0"
-      reason: "TypeScript 7 re-check (2026-12-15): rollup build still fails — @rollup/plugin-typescript@12.4.0 Cannot read properties of undefined (reading 'ES2015') with typescript@7.0.2."
+      reason: "TypeScript 7 re-check (2026-12-22): rollup build fails — @rollup/plugin-typescript@12.4.0 Cannot read properties of undefined (reading 'ES2015') with typescript@7.1.2."
       source: automation
       since: 2026-11-14
-      last_checked: 2026-12-15
+      last_checked: 2026-12-22
       migration_pr: null
     - package: baseline-browser-mapping
       root: /
@@ -42,5 +42,5 @@ holds:
       reason: "baseline-browser-mapping publishes almost daily. Pin blocks grouped Dependabot NoChangeError noise; caret already allows routine lockfile bumps within range."
       source: automation
       since: 2026-11-14
-      last_checked: 2026-12-15
+      last_checked: 2026-12-22
       migration_pr: null
