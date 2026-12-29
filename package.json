@@ -1,6 +1,6 @@
 {
     "name": "@artus-engineering/react-gdpr-cookie-consent",
-    "version": "2.0.9",
+    "version": "2.0.7",
     "packageManager": "pnpm@12.31.0",
     "type": "module",
     "description": "A simple and customizable GDPR cookie consent component for React.",
